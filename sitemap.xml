@@ -8,27 +8,15 @@
   </url>
 
   <url>
-    <loc>https://alpaguide.fr/mentions-legales</loc>
-    <priority>0.80</priority>
+    <loc>https://alpaguide.fr/mentions.html</loc>
+    <priority>0.30</priority>
     <changefreq>yearly</changefreq>
   </url>
 
   <url>
-    <loc>https://alpaguide.fr/#offres</loc>
-    <priority>0.70</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-
-  <url>
-    <loc>https://alpaguide.fr/#faq</loc>
-    <priority>0.60</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-
-  <url>
-    <loc>https://alpaguide.fr/#beta</loc>
-    <priority>0.70</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://alpaguide.fr/cgu-cgv.html</loc>
+    <priority>0.30</priority>
+    <changefreq>yearly</changefreq>
   </url>
 
 </urlset>
